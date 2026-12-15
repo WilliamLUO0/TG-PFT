@@ -1,6 +1,6 @@
 """An official PyTorch implementation of "TG-PFT: A Topography-Guided Progressive Focused Transformer for Flood Map Downscaling".
 
-arXiv: https://arxiv.org/abs/XXXX.XXXXX
+arXiv: https://arxiv.org/abs/2612.06336
 
 Built upon PFT: https://github.com/LabShuHangGU/PFT-SR
 """

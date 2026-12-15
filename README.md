@@ -10,7 +10,7 @@
 [Jingfeng Zhang](https://scholar.google.com/citations?hl=en&user=NS0P1FkAAAAJ&view_op=list_works&sortby=pubdate),
 [Yifan Yang](https://scholar.google.com.hk/citations?user=r95KMBUAAAAJ&hl=zh-CN&oi=sra)
 
-[![arXiv](https://img.shields.io/badge/arXiv-XXXX.XXXXX-AD1C18.svg?logo=arXiv)](https://arxiv.org/abs/XXXX.XXXXX)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.06336-AD1C18.svg?logo=arXiv)](https://arxiv.org/abs/2612.06336)
 [![Python](https://img.shields.io/badge/Python-3.9-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.5-EE4C2C.svg?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![BG-Flood](https://img.shields.io/badge/Hydrodynamics-BG--Flood-0A7BBB.svg)](https://github.com/CyprienBosserelle/BG_Flood)
@@ -334,7 +334,7 @@ If you find this work useful, please cite:
 @article{luo2026tgpft,
   title   = {TG-PFT: A Topography-Guided Progressive Focused Transformer for Flood Map Downscaling},
   author  = {Luo, Zihao and Xu, Zhonghou and Zorn, Conrad and Lane, Emily M. and Carey-Smith, Trevor and Zhang, Jingfeng and Yang, Yifan},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
+  journal = {arXiv preprint arXiv:2612.06336},
   year    = {2026}
 }
 ```
